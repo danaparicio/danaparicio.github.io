@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://danaparicio.com/sitemap.xml
